@@ -19,7 +19,10 @@ declare(strict_types=1);
 namespace OP;
 
 //	...
-D('isLoggedin', OP()->Unit('Login')->isLoggedin());
+D('isLoggedin', OP()->Unit('Login')->isLoggedin() );
 
 //	...
 OP()->Unit('Login')->Auto();
+
+//	...
+D( OP()->Unit('Login')->Info() );
