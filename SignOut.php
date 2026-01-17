@@ -19,4 +19,5 @@ declare(strict_types=1);
 namespace OP;
 
 //	...
-OP()->Unit('Login')->SignOut();
+$io = OP()->Unit('Login')->Logout();
+D($io);
